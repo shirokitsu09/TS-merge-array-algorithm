@@ -1,0 +1,34 @@
+{
+  "name": "ts-merge-array-algorithm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/main.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shirokitsu09/TS-merge-array-algorithm.git"
+  },
+  "keywords": [
+    "typescript",
+    "algorithm",
+    "merge",
+    "unit-test"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shirokitsu09/TS-merge-array-algorithm/issues"
+  },
+  "homepage": "https://github.com/shirokitsu09/TS-merge-array-algorithm#readme",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  }
+}
